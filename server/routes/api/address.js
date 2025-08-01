@@ -43,6 +43,8 @@ router.get('/', auth, async (req, res) => {
   }
 });
 
+
+//setup address api
 router.get('/:id', async (req, res) => {
   try {
     const addressId = req.params.id;
